@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Property Estimates",
+  "type": "object",
+  "properties": {
+    "ARV": { "type": "number" },
+    "Light Rehab Est": { "type": "number" },
+    "MED REHAB": { "type": "number" },
+    "Full Rehab Est": { "type": "number" }
+  },
+  "required": ["ARV", "Light Rehab Est", "MED REHAB", "Full Rehab Est"],
+  "additionalProperties": false
+}
